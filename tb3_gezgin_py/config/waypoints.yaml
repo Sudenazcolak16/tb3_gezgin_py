@@ -1,0 +1,24 @@
+gezgin_node:
+  ros__parameters:
+    frame_id: "map"
+    waypoints:
+      - name: "Point 1"
+        x: 0.65
+        y: 0.45
+        yaw: 0.0
+      - name: "Point 2"
+        x: 1.35
+        y: -0.35
+        yaw: 1.57
+      - name: "Point 3"
+        x: 0.20
+        y: -1.25
+        yaw: 3.14
+      - name: "Point 4"
+        x: -1.10
+        y: -0.80
+        yaw: -1.57
+      - name: "Point 5"
+        x: -1.20
+        y: 0.95
+        yaw: 0.78

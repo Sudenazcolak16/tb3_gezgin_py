@@ -1,0 +1,24 @@
+gezgin_node:
+  ros__parameters:
+    frame_id: map
+    waypoints:
+      - name: Nokta 1
+        x: 0.5
+        y: 0.5
+        yaw: 0.0
+      - name: Nokta 2
+        x: 1.5
+        y: 0.5
+        yaw: 0.0
+      - name: Nokta 3
+        x: 1.5
+        y: -0.5
+        yaw: 0.0
+      - name: Nokta 4
+        x: 0.5
+        y: -0.5
+        yaw: 0.0
+      - name: Nokta 5
+        x: 0.0
+        y: 0.0
+        yaw: 0.0
